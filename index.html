@@ -1,54 +1,157 @@
-<!DOCTYPE html>
-<html lang="en-US">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Mark Calla | WDD 130</title>
-        <meta name="description" content="Mark Calla's BYU-I WDD 130 Course Home Page">
-        <meta name="author" content="Mark Calla">
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Mark Calla's WDD 130 course page, personal introduction, and web design projects."
+    />
+    <meta name="author" content="Mark Calla" />
+    <meta name="theme-color" content="#102522" />
+    <title>Mark Calla | WDD 130</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
 
-        <link rel="stylesheet" href="styles/styles.css">
-    </head>
-    <body>
-        <header>
-            <nav>
-                <a href="#">Home</a>
-                <a href="wwr/">Rafting Website</a>
-                <a href="wwr/site-plan-rafting.html">Siteplan</a>
-                <a href="https://linkedin.com">Linkedin</a>
-                <a href="https://facebook.com">Facebook</a>
-            </nav>
-        </header>
-        <div class="grid">
-            <main>
-                <h1>Mark Calla | WDD 130</h1>
-                <hr>
-                <img src="images/pictur'merollin'.jpg" alt="Hello, my name is Mark Calla">
-                <p> Hello there! My name is Mark Calla, I like to ride a bicycle in dangerous ways (for example, without hands and with sunglasses 
-                    at night on a busy road, is this a joke or not?), I usually read books or fiction novels among other genres, I am 26 years old 
-                    and served a mission in Paraguay. I work as an airport assistant in my city, although I am still looking for a job to help me 
-                    improve my programming skills.
-                </p>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="wordmark" href="#top" aria-label="Mark Calla, home">
+          <span class="wordmark-mark" aria-hidden="true">M</span>
+          <span>Mark Calla<span class="wordmark-period">.</span></span>
+        </a>
+        <nav class="primary-nav" aria-label="Main navigation">
+          <a class="nav-link" href="#about">About</a>
+          <a class="nav-link" href="#projects">Course projects</a>
+          <a class="nav-link nav-link-cta" href="quiz.html">HTML &amp; CSS quiz <span aria-hidden="true">↗</span></a>
+        </nav>
+      </div>
+    </header>
 
-                <ul class="box">
-                    <li><a href="https://www.churchofjesuschrist.org/temples/details/cusco-peru-temple" target="_blank">Cuzco Peru Temple</a></li>
-                    <li><a href="https://www.churchofjesuschrist.org/temples/details/arequipa-peru-temple" target="_blank">Arequipa Peru Temple</a></li>
-                    <li><a href="https://www.churchofjesuschrist.org/temples/details/asuncion-paraguay-temple" target="_blank">Asuncion Paraguay Temple</a></li>
-                </ul>
-            </main> 
-            <aside class="box">
-                <h2>Tacna</h2>
-                <img src="images/alto-de-la-alianza.jpg" alt="Tacna's Alto de la Alianza">
-                <p>
-                    "The monument is located in the site of the Battle of Tacna, a battle that took place on May 26, 1880 between the allied Bolivian
-                    and Peruvian forces against the Chilean Army that resulted in the alliance's retreat and the loss of their strongholds in Arica 
-                    and Tacna, as well as a period known locally as the captivity of Tacna, part of the larger Chilean–Peruvian territorial dispute 
-                    that lasted about 50 years." - wiki
-                </p>
-            </aside>
+    <main id="main-content">
+      <section class="hero page-shell" id="top" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Web design &amp; development · WDD 130</p>
+          <h1 id="hero-title">Learning to build<br /><span>for the web.</span></h1>
+          <p class="hero-intro">
+            A little about me, the places that matter to me, and the projects I’m building as I learn web design.
+          </p>
+          <a class="text-link" href="#projects">Explore my course projects <span aria-hidden="true">↓</span></a>
         </div>
-        <footer>
-            <p>©️2023🗿 Mark Anthony Calla Vargaya 🗿 Tacna, Peru</p>
-        </footer>
-    </body> <!--Last modification May 4, 2023-->
+        <div class="hero-art" aria-hidden="true">
+          <div class="hero-orbit orbit-one"></div>
+          <div class="hero-orbit orbit-two"></div>
+          <div class="hero-sun"></div>
+          <div class="hero-land hero-land-back"></div>
+          <div class="hero-land hero-land-front"></div>
+          <span class="hero-coordinate">TACNA, PERU<br />SOUTHERN PERU</span>
+          <span class="hero-index">01 <i></i> 03</span>
+        </div>
+        <div class="hero-footnote"><span>PERSONAL COURSE PAGE</span><span>DESIGNED TO KEEP EXPLORING</span></div>
+      </section>
+
+      <section class="about-section" id="about" aria-labelledby="about-title">
+        <div class="page-shell about-layout">
+          <div class="section-label"><span>01 / ABOUT</span><span class="label-line"></span></div>
+          <div class="about-content">
+            <div class="about-heading">
+              <p class="eyebrow">A few things about me</p>
+              <h2 id="about-title">Hi, I’m Mark<span class="accent-dot">.</span></h2>
+            </div>
+            <div class="about-detail">
+              <img
+                class="portrait"
+                src="images/pictur'merollin'.jpg"
+                alt="Portrait of Mark Calla"
+                width="200"
+                height="250"
+                loading="lazy"
+              />
+              <div class="about-copy">
+                <p>
+                  I enjoy reading books and fiction, and I like getting out on my bicycle. I served a mission in Paraguay and work as an airport assistant in my city.
+                </p>
+                <p>
+                  I’m also working on my programming skills through projects like the ones in WDD 130.
+                </p>
+                <div class="interest-row" aria-label="Interests">
+                  <span>Reading</span><span>Cycling</span><span>Learning to code</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="places-section page-shell" aria-labelledby="places-title">
+        <div class="section-label"><span>02 / ROOTS</span><span class="label-line"></span></div>
+        <div class="places-content">
+          <div class="places-intro">
+            <p class="eyebrow">A place I call home</p>
+            <h2 id="places-title">Tacna, <span>Peru.</span></h2>
+            <p>Tacna is a city in southern Peru with a rich history. The Alto de la Alianza monument stands at the site of the 1880 Battle of Tacna.</p>
+            <a class="text-link" href="https://en.wikipedia.org/wiki/Battle_of_Tacna" target="_blank" rel="noopener noreferrer">Learn about the Battle of Tacna <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>
+          </div>
+          <figure class="place-card">
+            <img
+              src="images/alto-de-la-alianza.jpg"
+              alt="Monument at Alto de la Alianza in Tacna, Peru"
+              width="640"
+              height="420"
+              loading="lazy"
+            />
+            <figcaption><span>ALTO DE LA ALIANZA</span><span>TACNA, PERU</span></figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="projects-section" id="projects" aria-labelledby="projects-title">
+        <div class="page-shell">
+          <div class="section-label section-label-light"><span>03 / COURSE WORK</span><span class="label-line"></span></div>
+          <div class="projects-heading">
+            <div>
+              <p class="eyebrow">Made while learning</p>
+              <h2 id="projects-title">Course projects<span class="accent-dot">.</span></h2>
+            </div>
+            <p class="projects-note">Small steps in HTML and CSS, collected here as part of WDD 130.</p>
+          </div>
+          <div class="project-grid">
+            <a class="project-card" href="wwr/">
+              <div class="project-visual rafting-visual" aria-hidden="true">
+                <span class="project-number">01</span>
+                <span class="river river-back"></span><span class="river river-front"></span>
+                <span class="raft-shape"></span>
+                <span class="visual-caption">RIVER / ROUTE / TEAM</span>
+              </div>
+              <div class="project-info"><div><p class="project-type">MULTI-PAGE WEBSITE</p><h3>White Water Rafting</h3></div><span class="project-arrow" aria-hidden="true">↗</span></div>
+            </a>
+            <a class="project-card" href="quiz.html">
+              <div class="project-visual quiz-visual" aria-hidden="true">
+                <span class="project-number">02</span>
+                <div class="quiz-sheet"><span class="quiz-sheet-title">WEB BASICS</span><i></i><i></i><i></i><b>?</b></div>
+                <span class="visual-caption">HTML / CSS / PRACTICE</span>
+              </div>
+              <div class="project-info"><div><p class="project-type">FORM EXERCISE</p><h3>HTML &amp; CSS Quiz</h3></div><span class="project-arrow" aria-hidden="true">↗</span></div>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="page-shell footer-inner">
+        <a class="wordmark footer-wordmark" href="#top"><span class="wordmark-mark" aria-hidden="true">M</span><span>Mark Calla<span class="wordmark-period">.</span></span></a>
+        <p>WDD 130 · Tacna, Peru</p>
+        <a class="back-to-top" href="#top">Back to top <span aria-hidden="true">↑</span></a>
+      </div>
+      <div class="page-shell copyright">© <span id="current-year">2026</span> Mark Anthony Calla Vargaya</div>
+    </footer>
+  </body>
 </html>
